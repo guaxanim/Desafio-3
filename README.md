@@ -117,7 +117,6 @@ desafio03-festival-ilha-do-som/
 ├── analise/
 │   ├── analise.ipynb
 │   ├── requirements.txt
-│   ├── planilha_squad.xlsx
 │   ├── analise.py
 │   └── extrair_fontes.py
 ├── imagens/
