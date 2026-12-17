@@ -14,7 +14,7 @@
 
 **Python** (pandas, matplotlib e seaborn) para tratamento, cruzamento, análise e visualizações; **planilha modelo do squad** para consolidar a análise e entregar o contrato de saída à Automação.
 
-O notebook executado está em [analise/analise.ipynb](analise/analise.ipynb). A versão Excel do modelo completo está em [analise/planilha_squad.xlsx](analise/planilha_squad.xlsx).
+O notebook executado está em [analise/analise.ipynb](analise/analise.ipynb). 
 
 ## 3. Link da planilha do squad
 
