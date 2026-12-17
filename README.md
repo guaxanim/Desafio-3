@@ -18,12 +18,11 @@ O notebook executado está em [analise/analise.ipynb](analise/analise.ipynb).
 
 ## 3. Link da planilha do squad
 
-Cópia recebida do modelo: **Cópia de Planilha modelo do squad – Desafio 03 (Festival Ilha do Som).xlsx**. A [versão final preenchida](analise/planilha_squad.xlsx) acompanha o repositório.
+Cópia recebida do modelo: **Cópia de Planilha modelo do squad – Desafio 03 (Festival Ilha do Som).xlsx**.
 
-[Abrir a planilha compartilhada do squad no Google Drive]([https://drive.google.com/file/d/1amBi_zHPDKgBkktudicbD3KvvuPcJUBL/view?usp=sharing](https://docs.google.com/spreadsheets/d/1U1LVBmMoCLI6FzvyVGZE4ZGq3z-GWDmgCq3xAP6pslA/edit?gid=1220012390#gid=1220012390))
+[Abrir a planilha compartilhada do squad no Google Drive](https://docs.google.com/spreadsheets/d/1U1LVBmMoCLI6FzvyVGZE4ZGq3z-GWDmgCq3xAP6pslA/edit?gid=1220012390#gid=1220012390))
 
 
-Compartilhamento exigido: **Qualquer pessoa com o link — Leitor**. Testar o link em uma janela anônima antes do envio.
 
 ## 4. Como fizemos
 
