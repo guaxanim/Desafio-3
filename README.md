@@ -93,8 +93,6 @@ Os cinco campos estão preenchidos na linha 2 da aba `Resumo` da planilha do squ
 | `variacao_vendas` | -18,53% (fração numérica: -0,1853253206939213) |
 | `recomendacoes` | 1) Estoque: na Praça de Alimentação, repor os itens de maior demanda antes das 20h e monitorar o estoque a cada 30 min entre 20h e 22h; houve estoque zerado em 8/8 registros e 4 relatos.<br>2) Fila: na Praça de Alimentação, manter ao menos 6 caixas ativos das 20h às 22h, com equipe de apoio e fila organizada; houve 3 relatos de fila e o número de caixas caiu a 4.<br>3) Pagamento: na Praça de Alimentação, testar Pix e cartões antes das 20h e ativar conexão/terminal de contingência entre 20h e 22h; recusas subiram de 9 para 58 e houve 3 relatos. |
 
-O campo `recomendacoes` é uma única célula com três recomendações separadas por quebras de linha. A etapa de Automação deve consumir o contrato para elaborar/enviar o e-mail.
-
 ## 8. Recomendações à diretoria
 
 1. **Estoque:** na Praça de Alimentação, repor os itens de maior demanda antes das 20h e monitorar o estoque a cada 30 min entre 20h e 22h; houve estoque zerado em 8/8 registros e 4 relatos.
@@ -135,17 +133,4 @@ desafio03-festival-ilha-do-som/
     ├── relatos_duplicados.csv
     └── vendas_qtd_ausente.csv
 ```
-
-## Como executar (opcional)
-
-O notebook já está executado, com tabelas e gráficos renderizados. Para reproduzir a análise, com Python 3, a partir da raiz do repositório:
-
-```bash
-python -m pip install -r analise/requirements.txt
-python analise/analise.py
-```
-
-Ou execute `jupyter lab` e abra `analise/analise.ipynb`. As fontes em CSV estão incluídas. A extração original a partir de XLSX e PDF é opcional e requer o Poppler (`pdftotext`).
-
-**Observações:** o arquivo Excel preserva as abas do modelo do squad; a referência do mapa de relatos em I10 foi corrigida e o ponto crítico do Dashboard agora referencia o Resumo. A planilha e as imagens retratam as bases recebidas. Após alterações nos dados, reexecute o pipeline e atualize a planilha. A versão XLSX não contém projeto VBA. Confirme com o squad a autorização para disponibilizar os nomes abreviados e os comentários presentes nas bases. O código de coleta e envio de e-mail, de responsabilidade da Automação, não foi incluído nesta entrega de Ciência de Dados.
 
