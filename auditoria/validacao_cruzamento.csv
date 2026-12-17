@@ -1,0 +1,145 @@
+﻿setor,faixa_horaria,campo,valor_pipeline,valor_planilha,status
+Bar Central,16h - 18h,setor,Bar Central,Bar Central,OK
+Bar Central,16h - 18h,faixa_horaria,16h - 18h,16h - 18h,OK
+Bar Central,16h - 18h,valor_vendido,5665.44,5665.44,OK
+Bar Central,16h - 18h,transacoes_recusadas,10,10,OK
+Bar Central,16h - 18h,relatos_problema,0,0,OK
+Bar Central,16h - 18h,relatos_estoque,0,0,OK
+Bar Central,16h - 18h,media_estrelas,,,OK
+Bar Central,16h - 18h,venda_faixa_anterior,,,OK
+Bar Central,16h - 18h,variacao,,,OK
+Bar Central,18h - 20h,setor,Bar Central,Bar Central,OK
+Bar Central,18h - 20h,faixa_horaria,18h - 20h,18h - 20h,OK
+Bar Central,18h - 20h,valor_vendido,9354.76,9354.76,OK
+Bar Central,18h - 20h,transacoes_recusadas,9,9,OK
+Bar Central,18h - 20h,relatos_problema,4,4,OK
+Bar Central,18h - 20h,relatos_estoque,0,0,OK
+Bar Central,18h - 20h,media_estrelas,2.5,2.5,OK
+Bar Central,18h - 20h,venda_faixa_anterior,5665.44,5665.44,OK
+Bar Central,18h - 20h,variacao,0.6511974356801945,0.6511974357,OK
+Bar Central,20h - 22h,setor,Bar Central,Bar Central,OK
+Bar Central,20h - 22h,faixa_horaria,20h - 22h,20h - 22h,OK
+Bar Central,20h - 22h,valor_vendido,17282.04,17282.04,OK
+Bar Central,20h - 22h,transacoes_recusadas,37,37,OK
+Bar Central,20h - 22h,relatos_problema,3,3,OK
+Bar Central,20h - 22h,relatos_estoque,1,1,OK
+Bar Central,20h - 22h,media_estrelas,1.6666666666666667,1.666666667,OK
+Bar Central,20h - 22h,venda_faixa_anterior,9354.76,9354.76,OK
+Bar Central,20h - 22h,variacao,0.8474060264507054,0.8474060265,OK
+Bar Central,22h - 00h,setor,Bar Central,Bar Central,OK
+Bar Central,22h - 00h,faixa_horaria,22h - 00h,22h - 00h,OK
+Bar Central,22h - 00h,valor_vendido,11424.12,11424.12,OK
+Bar Central,22h - 00h,transacoes_recusadas,15,15,OK
+Bar Central,22h - 00h,relatos_problema,5,5,OK
+Bar Central,22h - 00h,relatos_estoque,3,3,OK
+Bar Central,22h - 00h,media_estrelas,2.0,2,OK
+Bar Central,22h - 00h,venda_faixa_anterior,17282.04,17282.04,OK
+Bar Central,22h - 00h,variacao,-0.3389599838907907,-0.3389599839,OK
+Bar Lagoa,16h - 18h,setor,Bar Lagoa,Bar Lagoa,OK
+Bar Lagoa,16h - 18h,faixa_horaria,16h - 18h,16h - 18h,OK
+Bar Lagoa,16h - 18h,valor_vendido,3823.9,3823.9,OK
+Bar Lagoa,16h - 18h,transacoes_recusadas,15,15,OK
+Bar Lagoa,16h - 18h,relatos_problema,0,0,OK
+Bar Lagoa,16h - 18h,relatos_estoque,0,0,OK
+Bar Lagoa,16h - 18h,media_estrelas,,,OK
+Bar Lagoa,16h - 18h,venda_faixa_anterior,,,OK
+Bar Lagoa,16h - 18h,variacao,,,OK
+Bar Lagoa,18h - 20h,setor,Bar Lagoa,Bar Lagoa,OK
+Bar Lagoa,18h - 20h,faixa_horaria,18h - 20h,18h - 20h,OK
+Bar Lagoa,18h - 20h,valor_vendido,7702.49,7702.49,OK
+Bar Lagoa,18h - 20h,transacoes_recusadas,2,2,OK
+Bar Lagoa,18h - 20h,relatos_problema,2,2,OK
+Bar Lagoa,18h - 20h,relatos_estoque,0,0,OK
+Bar Lagoa,18h - 20h,media_estrelas,2.5,2.5,OK
+Bar Lagoa,18h - 20h,venda_faixa_anterior,3823.9,3823.9,OK
+Bar Lagoa,18h - 20h,variacao,1.0143021522529354,1.014302152,OK
+Bar Lagoa,20h - 22h,setor,Bar Lagoa,Bar Lagoa,OK
+Bar Lagoa,20h - 22h,faixa_horaria,20h - 22h,20h - 22h,OK
+Bar Lagoa,20h - 22h,valor_vendido,14775.85,14775.85,OK
+Bar Lagoa,20h - 22h,transacoes_recusadas,30,30,OK
+Bar Lagoa,20h - 22h,relatos_problema,4,4,OK
+Bar Lagoa,20h - 22h,relatos_estoque,1,1,OK
+Bar Lagoa,20h - 22h,media_estrelas,1.5,1.5,OK
+Bar Lagoa,20h - 22h,venda_faixa_anterior,7702.49,7702.49,OK
+Bar Lagoa,20h - 22h,variacao,0.918321218203464,0.9183212182,OK
+Bar Lagoa,22h - 00h,setor,Bar Lagoa,Bar Lagoa,OK
+Bar Lagoa,22h - 00h,faixa_horaria,22h - 00h,22h - 00h,OK
+Bar Lagoa,22h - 00h,valor_vendido,12746.16,12746.16,OK
+Bar Lagoa,22h - 00h,transacoes_recusadas,18,18,OK
+Bar Lagoa,22h - 00h,relatos_problema,1,1,OK
+Bar Lagoa,22h - 00h,relatos_estoque,0,0,OK
+Bar Lagoa,22h - 00h,media_estrelas,2.0,2,OK
+Bar Lagoa,22h - 00h,venda_faixa_anterior,14775.85,14775.85,OK
+Bar Lagoa,22h - 00h,variacao,-0.1373653630755591,-0.1373653631,OK
+Bar Palco Principal,16h - 18h,setor,Bar Palco Principal,Bar Palco Principal,OK
+Bar Palco Principal,16h - 18h,faixa_horaria,16h - 18h,16h - 18h,OK
+Bar Palco Principal,16h - 18h,valor_vendido,5629.4,5629.4,OK
+Bar Palco Principal,16h - 18h,transacoes_recusadas,6,6,OK
+Bar Palco Principal,16h - 18h,relatos_problema,0,0,OK
+Bar Palco Principal,16h - 18h,relatos_estoque,0,0,OK
+Bar Palco Principal,16h - 18h,media_estrelas,,,OK
+Bar Palco Principal,16h - 18h,venda_faixa_anterior,,,OK
+Bar Palco Principal,16h - 18h,variacao,,,OK
+Bar Palco Principal,18h - 20h,setor,Bar Palco Principal,Bar Palco Principal,OK
+Bar Palco Principal,18h - 20h,faixa_horaria,18h - 20h,18h - 20h,OK
+Bar Palco Principal,18h - 20h,valor_vendido,10026.71,10026.71,OK
+Bar Palco Principal,18h - 20h,transacoes_recusadas,9,9,OK
+Bar Palco Principal,18h - 20h,relatos_problema,1,1,OK
+Bar Palco Principal,18h - 20h,relatos_estoque,0,0,OK
+Bar Palco Principal,18h - 20h,media_estrelas,3.0,3,OK
+Bar Palco Principal,18h - 20h,venda_faixa_anterior,5629.4,5629.4,OK
+Bar Palco Principal,18h - 20h,variacao,0.7811329804242014,0.7811329804,OK
+Bar Palco Principal,20h - 22h,setor,Bar Palco Principal,Bar Palco Principal,OK
+Bar Palco Principal,20h - 22h,faixa_horaria,20h - 22h,20h - 22h,OK
+Bar Palco Principal,20h - 22h,valor_vendido,16727.56,16727.56,OK
+Bar Palco Principal,20h - 22h,transacoes_recusadas,51,51,OK
+Bar Palco Principal,20h - 22h,relatos_problema,5,5,OK
+Bar Palco Principal,20h - 22h,relatos_estoque,1,1,OK
+Bar Palco Principal,20h - 22h,media_estrelas,1.6,1.6,OK
+Bar Palco Principal,20h - 22h,venda_faixa_anterior,10026.71,10026.71,OK
+Bar Palco Principal,20h - 22h,variacao,0.6682999707780521,0.6682999708,OK
+Bar Palco Principal,22h - 00h,setor,Bar Palco Principal,Bar Palco Principal,OK
+Bar Palco Principal,22h - 00h,faixa_horaria,22h - 00h,22h - 00h,OK
+Bar Palco Principal,22h - 00h,valor_vendido,13379.39,13379.39,OK
+Bar Palco Principal,22h - 00h,transacoes_recusadas,43,43,OK
+Bar Palco Principal,22h - 00h,relatos_problema,3,3,OK
+Bar Palco Principal,22h - 00h,relatos_estoque,1,1,OK
+Bar Palco Principal,22h - 00h,media_estrelas,1.3333333333333333,1.333333333,OK
+Bar Palco Principal,22h - 00h,venda_faixa_anterior,16727.56,16727.56,OK
+Bar Palco Principal,22h - 00h,variacao,-0.2001588994449878,-0.2001588994,OK
+Praça de Alimentação,16h - 18h,setor,Praça de Alimentação,Praça de Alimentação,OK
+Praça de Alimentação,16h - 18h,faixa_horaria,16h - 18h,16h - 18h,OK
+Praça de Alimentação,16h - 18h,valor_vendido,14349.04,14349.04,OK
+Praça de Alimentação,16h - 18h,transacoes_recusadas,15,15,OK
+Praça de Alimentação,16h - 18h,relatos_problema,0,0,OK
+Praça de Alimentação,16h - 18h,relatos_estoque,0,0,OK
+Praça de Alimentação,16h - 18h,media_estrelas,5.0,5,OK
+Praça de Alimentação,16h - 18h,venda_faixa_anterior,,,OK
+Praça de Alimentação,16h - 18h,variacao,,,OK
+Praça de Alimentação,18h - 20h,setor,Praça de Alimentação,Praça de Alimentação,OK
+Praça de Alimentação,18h - 20h,faixa_horaria,18h - 20h,18h - 20h,OK
+Praça de Alimentação,18h - 20h,valor_vendido,33803.26,33803.26,OK
+Praça de Alimentação,18h - 20h,transacoes_recusadas,9,9,OK
+Praça de Alimentação,18h - 20h,relatos_problema,0,0,OK
+Praça de Alimentação,18h - 20h,relatos_estoque,0,0,OK
+Praça de Alimentação,18h - 20h,media_estrelas,,,OK
+Praça de Alimentação,18h - 20h,venda_faixa_anterior,14349.04,14349.04,OK
+Praça de Alimentação,18h - 20h,variacao,1.3557854741501871,1.355785474,OK
+Praça de Alimentação,20h - 22h,setor,Praça de Alimentação,Praça de Alimentação,OK
+Praça de Alimentação,20h - 22h,faixa_horaria,20h - 22h,20h - 22h,OK
+Praça de Alimentação,20h - 22h,valor_vendido,27538.66,27538.66,OK
+Praça de Alimentação,20h - 22h,transacoes_recusadas,58,58,OK
+Praça de Alimentação,20h - 22h,relatos_problema,10,10,OK
+Praça de Alimentação,20h - 22h,relatos_estoque,4,4,OK
+Praça de Alimentação,20h - 22h,media_estrelas,1.6,1.6,OK
+Praça de Alimentação,20h - 22h,venda_faixa_anterior,33803.26,33803.26,OK
+Praça de Alimentação,20h - 22h,variacao,-0.1853253206939213,-0.1853253207,OK
+Praça de Alimentação,22h - 00h,setor,Praça de Alimentação,Praça de Alimentação,OK
+Praça de Alimentação,22h - 00h,faixa_horaria,22h - 00h,22h - 00h,OK
+Praça de Alimentação,22h - 00h,valor_vendido,21764.69,21764.69,OK
+Praça de Alimentação,22h - 00h,transacoes_recusadas,12,12,OK
+Praça de Alimentação,22h - 00h,relatos_problema,1,1,OK
+Praça de Alimentação,22h - 00h,relatos_estoque,1,1,OK
+Praça de Alimentação,22h - 00h,media_estrelas,2.0,2,OK
+Praça de Alimentação,22h - 00h,venda_faixa_anterior,27538.66,27538.66,OK
+Praça de Alimentação,22h - 00h,variacao,-0.2096677906622908,-0.2096677907,OK

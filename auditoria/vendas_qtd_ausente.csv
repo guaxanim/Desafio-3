@@ -1,0 +1,7 @@
+﻿data,setor,horario,faixa_horaria,caixas_abertos,qtd_vendas,valor_vendido,transacoes_recusadas,estoque_zerado
+2026-11-14,Bar Central,18:30,18h - 20h,2,,1239.64,1,Não
+2026-11-14,Bar Central,22:30,22h - 00h,4,,1644.90,1,Sim
+2026-11-14,Bar Palco Principal,23:00,22h - 00h,4,,1697.19,0,Sim
+2026-11-15,Bar Central,16:30,16h - 18h,4,,590.01,0,Não
+2026-11-15,Bar Palco Principal,16:00,16h - 18h,4,,637.14,1,Não
+2026-11-15,Bar Palco Principal,19:30,18h - 20h,2,,1386.14,3,Não
