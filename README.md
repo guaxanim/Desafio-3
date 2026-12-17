@@ -150,13 +150,3 @@ Ou execute `jupyter lab` e abra `analise/analise.ipynb`. As fontes em CSV estão
 
 **Observações:** o arquivo Excel preserva as abas do modelo do squad; a referência do mapa de relatos em I10 foi corrigida e o ponto crítico do Dashboard agora referencia o Resumo. A planilha e as imagens retratam as bases recebidas. Após alterações nos dados, reexecute o pipeline e atualize a planilha. A versão XLSX não contém projeto VBA. Confirme com o squad a autorização para disponibilizar os nomes abreviados e os comentários presentes nas bases. O código de coleta e envio de e-mail, de responsabilidade da Automação, não foi incluído nesta entrega de Ciência de Dados.
 
-## Checklist de publicação
-
-- [x] Informar os integrantes e trilhas do squad.
-- [ ] Confirmar eventual não participação conforme regras do desafio.
-- [x] Inserir o link da planilha compartilhada.
-- [ ] Atualizar a cópia online com a versão final (aba Resumo preenchida) e configurar o acesso geral como Leitor.
-- [ ] Integrar ao repositório do grupo os arquivos da Automação, se houver.
-- [ ] Criar o repositório público e verificar acesso em janela anônima.
-- [ ] Confirmar que o README mostra os mapas, e o notebook mostra tabelas e gráficos.
-- [x] Aba Resumo preenchida na versão final da planilha Excel, com os cinco campos.
